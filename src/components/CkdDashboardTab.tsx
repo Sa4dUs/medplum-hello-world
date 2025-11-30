@@ -24,7 +24,7 @@ export function CkdDashboardTab(): JSX.Element {
   return (
     <Document>
       <Title order={3} mb="xl">
-        CKD Prevention
+        RenAlert
       </Title>
       <iframe
         src={dashboardUrl}

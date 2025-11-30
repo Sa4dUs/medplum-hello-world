@@ -134,7 +134,7 @@ export function PatientPage(): JSX.Element {
                     title={`CKD Risk: ${ckdNotificationColor.toUpperCase()}`}
                   />
                 )}
-                CKD Prevention
+                RenAlert
               </div>
             </Tabs.Tab>
           </Tabs.List>
